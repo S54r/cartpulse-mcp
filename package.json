@@ -1,0 +1,29 @@
+{
+  "name": "cartpulse-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server & zero-dependency CLI for Shopify storefront checkout QA and AI-shopping structured-data readiness audits.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://cartpulse-alpha.vercel.app/mcp-setup",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/S54r/cartpulse-mcp.git"
+  },
+  "bin": {
+    "cartpulse-audit": "./cartpulse-audit.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "shopify",
+    "checkout-qa",
+    "ai-shopping",
+    "json-ld",
+    "llms-txt",
+    "x402"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
